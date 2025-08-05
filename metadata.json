@@ -1,0 +1,8 @@
+{
+  "name": "Testing and Verification Automation",
+  "description": "An AI-powered assistant that automates the testing and verification of electronic circuits and systems. The assistant simulates inputs, validates outputs, detects faults, and provides reliability reports in real time.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "prompt": ""
+}
